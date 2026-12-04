@@ -2,14 +2,15 @@ import Datetime from "./Datetime";
 import type { CollectionEntry } from "astro:content";
 
 export interface Props {
+  id: string;
   frontmatter: CollectionEntry<"speaking">["data"];
 }
 
-export default function Event({ frontmatter }: Props) {
+export default function Event({ id, frontmatter }: Props) {
   const { name, link, websiteLink, date, description, organizer } = frontmatter;
 
   return (
-    <li className="my-6 flex flex-col gap-[1px]">
+    <li id={id} className="my-6 flex flex-col gap-[1px]">
       <h3 className="text-lg font-medium">{organizer}</h3>
       {websiteLink && (
         <a
