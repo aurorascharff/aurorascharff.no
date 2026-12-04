@@ -2,7 +2,7 @@
 import { LOCALE, SITE } from "@config";
 import "@styles/base.css";
 import { ClientRouter } from "astro:transitions";
-import CertVisual from "../components/CertVisual.tsx";
+// import CertVisual from "../components/CertVisual.tsx";
 // import BannerStudio from "../components/BannerStudio.astro";
 import Analytics from "@vercel/analytics/astro";
 
@@ -98,10 +98,11 @@ const socialImageURL = new URL(
       rel="stylesheet"
     />
 
-    <!-- Preload Certificate Images -->
+    <!-- Preload Certificate Images
     <link rel="preload" as="image" href="/assets/cert1.svg" />
     <link rel="preload" as="image" href="/assets/cert2.svg" />
     <link rel="preload" as="image" href="/assets/cert3.svg" />
+    -->
 
     <meta name="theme-color" content="" />
 
@@ -127,7 +128,7 @@ const socialImageURL = new URL(
   </head>
   <body>
     <!-- <BannerStudio /> -->
-    <CertVisual client:load />
+    {/* <CertVisual client:load /> */}
     <slot />
     <Analytics />
   </body>
